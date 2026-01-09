@@ -1,0 +1,31 @@
+<%- include('partials/head') %>
+
+  <body>
+         <%- include('partials/nav') %>
+    <h1 class="welcome-heading">Here are our FavouriteList homes</h1>
+    <div class="wrapper">
+      <% favHomes.forEach((home)=>{ %>
+        <div class="home-card">
+          <ul class="welcome-ul">
+            <li class="home-items">
+              <h3 class="welcome-heading-item">
+                <%= home.houseName %>
+              </h3> <br />
+              <h3 class="welcome-heading-item-price"> Price: $<%= home.price %>
+              </h3> <br />
+              <h3 class="welcome-heading-item"> Location:<%= home.location %>
+              </h3> <br />
+     <div class="btn-div">
+                 <a href="/home-list/<%= home._id %>"> <button class="btn">Details </button></a> 
+              <button class="btn">Book Now</button>
+                     <%-include('partials/removeFavourite',{home:home}) %>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <% }) %>
+    </div>
+
+  </body>
+
+  </html>

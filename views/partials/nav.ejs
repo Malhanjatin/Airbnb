@@ -1,0 +1,21 @@
+<div class="welcome-nav">
+  <h1 class="welcome-headings">Welcome to aribnb</h1>
+
+  <% if (isLoggedIn) { %>
+      <% if (user && user.userType=== 'guest') { %>
+    <a href="/home-list">HomeList</a>
+    <a href="/favourite-list">FavouriteList</a>
+    
+    <%} else if(user&& user.userType==='host'){ %>
+    <a href="/host/add-home">Add Home</a>
+    <a href="/host/host-home-list">Host HomeList</a>
+  <%}%>
+
+    <form action="/logout" method="POST" class="btn">
+      <button type="submit">Logout</button>
+    </form>
+  <% } else { %>
+    <a href="/login">Login</a>
+       <a href="/signup">Signup</a>
+  <% } %>
+</div>

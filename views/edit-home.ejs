@@ -1,0 +1,22 @@
+<%- include('partials/head') %>
+
+    <body>
+        <%- include('partials/nav') %>
+        <h1 class="welcome-heading-info"> <%= editing ? "Edit": "Register" %> Register your home on AirBnB</h1>
+        <div class="info-div">
+            <form action="/host/<%= editing ? "edit-home" : "add-home" %>" method="POST" class="form-div">
+                <input type="hidden" name="id" value="<%= editing ? home._id: "" %>"   />
+
+                <input type="text" name="houseName" placeholder="enter house name" class="form-input"
+                    value="<%= editing? home.houseName: ""%>" />
+
+                <input type="number" name="price" placeholder="enter house price" class="form-input" value="<%= editing ? home.price :"" %>" />
+                <input type="text" name="location" placeholder="enter house address" class="form-input" value="<%= editing ? home.location: "" %>" />
+                <input type="submit" class="form-input" value="<%= editing ? "Update Home" : "Add Home" %>"/>
+               
+
+            </form>
+        </div>
+    </body>
+
+    </html>

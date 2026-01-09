@@ -1,0 +1,392 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.welcome-heading {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 1.5rem;
+  color: blue;
+  text-align: center;
+  margin-top: 30px;
+}
+.welcome-headings {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 1.5rem;
+  color: blue;
+  text-align: center;
+}
+.welcome-heading-info{
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 1.5rem;
+  color: blue;
+  text-align: center;
+  margin-bottom: 10px;
+  margin-top: 20px;
+}
+.welcome-nav {
+  width: 100%;
+  min-height: 30%;
+  padding: 10px;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: darkcyan;
+}
+.welcome-nav a {
+  text-decoration: none;
+  font-size: 1.4rem;
+    font-family:sans-serif;
+}
+
+.welcome-nav a:hover {
+  color: white;
+
+}
+.welcome-ul {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  font-size: 16px;
+}
+
+.info-div {
+  width: 50%;
+  border: 4px solid green;
+  box-shadow: inset;
+  margin-top: 50px;
+  border-radius: 10px;
+  margin: auto;
+box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.form-div {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.form-input {
+  padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 10px;
+  width: 30%;
+  color: red;
+  text-align: center;
+  font-weight: 700;
+  margin: 10px;
+}
+
+.home-card {
+  width: 20%;
+  margin: auto;
+
+  align-items: center;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  margin-top: 50px;
+}
+.home-card:hover {
+  transform: translateY(-5px);
+  transition: all ease-in-out 0.8s;
+}
+.welcome-heading-item {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: rgb(51, 99, 68);
+  text-align: center;
+}
+.home-items {
+  flex-direction: column;
+  display: flex;
+  align-items: flex-start;
+}
+.welcome-heading-item-price {
+  color: red;
+}
+
+.home-card h1,
+.home-card p,
+.home-card ul,
+.home-card li {
+  margin: 0; /* Removes the big automatic gaps */
+  padding: 5px 5px; /* Adds a tiny, controlled space for neatness */
+}
+
+/* If you are using <ul>, remove the default bullet padding too */
+.welcome-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap:10px;
+  
+
+}
+
+.btn-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;    /* Vertically aligns the middle of all buttons */
+  justify-content: flex-start; /* Aligns them to the left */
+  gap: 10px;              /* Space between buttons */
+  margin-top: 15px;
+}
+
+/* This targets the <a> tag and the <form> tags directly */
+.btn-div > * {
+  margin: 0 !important;   /* Force removes any default margins */
+  display: flex;          /* Makes the forms behave */
+}
+
+.btn{
+  padding: 4px 4px;
+  white-space: nowrap;    /* Prevents text from jumping to two lines */
+  height: 30px;           /* Gives all buttons the exact same height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(70, 156, 126, 0.429);
+  cursor: pointer; 
+  margin:5px;
+  font-family: Arial, Helvetica, sans-serif;
+  border-radius: 5px;
+
+}
+.btn:hover{
+   background-color: rgba(25, 128, 88, 0.912);
+     color:white;
+
+}
+.btn-div a{
+  text-decoration: none;
+}
+.login-form {
+    display: flex;
+    flex-direction: column; /* This stacks them vertically */
+    width: 300px;    
+    align-items: center;
+    justify-content: center;       /* Set a width so it's not full-screen */
+    margin: 0 auto;    
+    width: 80%;     /* Centers the form on the page */
+    gap: 15px;      
+
+    margin-top: 100px;   
+ box-shadow: 0 10px 25px rgba(144, 238, 199, 0.5);
+}
+
+.login-form input, 
+.login-form button {
+  padding: 10px;       /* Makes them easier to click */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    width: 30%;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+.user-type-container{
+  display: flex;       /* This aligns items horizontally */
+        /* Adds space between Guest and Host */
+    justify-content: center; /* Centers them in the form */
+ 
+}
+.user-type-container label {
+    display: flex;
+    align-items: center; /* Aligns circle with the text */
+    cursor: pointer;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Signup Page Styles */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.signup-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.signup-title {
+    color: #333;
+    font-family: 'Arial', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #555;
+    font-weight: 500;
+    font-family: 'Arial', sans-serif;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e1e5e9;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.user-type-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 20px 0;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-family: 'Arial', sans-serif;
+    color: #555;
+    font-weight: 500;
+}
+
+.radio-label input[type="radio"] {
+    margin-right: 8px;
+    accent-color: #667eea;
+}
+
+.terms-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.terms-container input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: #667eea;
+}
+
+.terms-container label {
+    color: #555;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.4;
+    cursor: pointer;
+}
+
+.signup-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Arial', sans-serif;
+}
+
+.signup-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.signup-btn:active {
+    transform: translateY(0);
+}
+
+/* Login Page Styles */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.login-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-title {
+    color: #333;
+    font-family: 'Arial', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.login-subtitle {
+    color: #666;
+    font-family: 'Arial', sans-serif;
+    font-size: 1rem;
+    margin-bottom: 30px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: 'Arial', sans-serif;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.login-btn:active {
+    transform: translateY(0);
+}
